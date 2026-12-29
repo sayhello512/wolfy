@@ -166,5 +166,5 @@ Install via ADB:
 ## 7. Known Limits & Maintenance Notes
 - **DRM / private content:** Widevine/FairPlay DRM streams, login-gated private Drive files, and account-only videos are intentionally not bypassed.
 - **YouTube maintenance:** `yt-dlp` now **auto-updates weekly** in the background via `WolfyAppContainer.maybeAutoUpdateYtDlp()`. A full BotGuard/WebView `PoToken` attestor can be added later as a standalone module if YouTube tightens throttling further.
-- **No API keys:** All leftover AI Studio `GEMINI_API_KEY` template references were removed; Wolfy requires zero external API keys.
+- **No API keys:** Wolfy requires zero external API keys.
 - **Minor Kotlin warnings:** 3 harmless deprecation/nullability warnings remain (`BrowserStore.kt:421`, `BrowserScreen.kt:2512`, `HomeScreen.kt:434`).
