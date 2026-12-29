@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Wolfy</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_browser">Browser</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_settings">Settings</string>
+    <string name="notification_channel_downloads">Active Downloads</string>
+    <string name="notification_channel_downloads_desc">Shows live progress for active Wolfy file and media downloads</string>
+    <string name="action_download">Download</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_add_paused">Add Paused</string>
+    <string name="action_start_download">Start Download</string>
+    <string name="action_paste_load">Load</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_clean_temp">Clean Leftover Temp Files</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_forward">Forward</string>
+    <string name="cd_home">Home</string>
+    <string name="cd_reload">Reload</string>
+    <string name="cd_bookmark">Toggle bookmark</string>
+    <string name="cd_shield">Ad-block shield</string>
+    <string name="cd_tabs">Switch tabs</string>
+    <string name="cd_more">More options</string>
+    <string name="cd_captured_videos">Captured videos</string>
+    <string name="cd_preview_video">Preview video</string>
+    <string name="cd_sort">Sort downloads</string>
+    <string name="cd_pause">Pause</string>
+    <string name="cd_resume">Resume</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_clear">Clear</string>
+    <string name="cd_app_logo">Wolfy emblem</string>
+</resources>

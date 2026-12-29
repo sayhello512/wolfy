@@ -1,0 +1,6 @@
+{
+  "name": "Wolfy",
+  "description": "Fast OLED-dark multi-threaded download manager and ad-blocking media-grabbing mobile browser with HLS probing, torrent metadata inspection, and smart queue controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
